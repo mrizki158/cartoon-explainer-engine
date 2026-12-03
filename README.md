@@ -107,4 +107,6 @@ python scripts/master_audio.py out/ep1-raw.mp4 siap-upload/01-ep1/01-video-9x16.
 ---
 
 ## Lisensi
-[MIT](./LICENSE) — bebas dipakai, dimodifikasi, dan dikembangkan untuk channel edukasi & konten kreatifmu.
+**[Creator License — Dilarang Jual Ulang](./LICENSE)** © 2026 [mrizki158](https://github.com/mrizki158/cartoon-explainer-engine).
+- **Boleh:** Dipakai gratis untuk belajar & membuat video konten channel kamu sendiri (termasuk video yang dimonetisasi di YouTube/TikTok/Reels).
+- **Dilarang keras:** Menjual ulang, mengemas ulang jadi produk digital/kursus berbayar, atau mendistribusikan ulang engine & `MASTER-PROMPT.md` ini secara komersial tanpa izin tertulis pemilik hak cipta.

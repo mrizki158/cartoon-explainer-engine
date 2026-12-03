@@ -1,21 +1,58 @@
-MIT License
+CARTOON EXPLAINER ENGINE — CREATOR LICENSE (NO RESALE)
+Copyright (c) 2026 mrizki158 (https://github.com/mrizki158/cartoon-explainer-engine)
+All Rights Reserved.
 
-Copyright (c) 2026 Cartoon Explainer Engine Contributors
+================================================================================
+RINGKASAN (BAHASA INDONESIA)
+================================================================================
+1. BOLEH (Diizinkan Gratis):
+   - Mengunduh, mempelajari, memodifikasi, dan menggunakan engine, script Python,
+     template Remotion, serta MASTER-PROMPT.md ini untuk memproduksi video konten
+     pribadi maupun channel media sosial Anda sendiri (termasuk video yang
+     dimonetisasi di YouTube, TikTok, dan Instagram).
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+2. DILARANG KERAS (Tanpa Izin Tertulis Pemilik Hak Cipta):
+   - Memperjualbelikan ulang (resale) seluruh atau sebagian kode, script, template,
+     panduan gaya, maupun MASTER-PROMPT.md ini dalam bentuk apa pun (termasuk
+     paket produk digital di Lynk.id, Gumroad, Shopee, Tokopedia, kursus/kelas
+     berbayar, grup VIP berbayar, atau layanan berlangganan/SaaS).
+   - Mengemas ulang (repackaging), menghapus kredit/hak cipta asli, atau mengklaim
+     engine dan prompt ini sebagai karya milik sendiri.
+   - Mendistribusikan ulang salinan publik di luar repositori resmi tanpa menyertakan
+     file LICENSE ini dan tautan sumber asli.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+================================================================================
+FULL LICENSE TERMS (ENGLISH)
+================================================================================
+Permission is hereby granted, free of charge, to any individual obtaining a copy
+of this software, scripts, guides, and prompt files (the "Software"), to use,
+copy, and modify the Software strictly for personal use and for creating original
+video content (including monetized videos on social media platforms such as
+YouTube, TikTok, and Instagram), subject to the following mandatory conditions:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. NO RESALE OR COMMERCIAL REDISTRIBUTION OF THE SOFTWARE:
+   You may NOT sell, resell, sublicense, rent, lease, bundle into paid digital
+   products, include in paid courses/memberships, or offer the Software (or any
+   derivative engine, template, or master prompt based on it) as a standalone
+   commercial product or paid SaaS without prior written permission from the
+   copyright holder (mrizki158).
+
+2. ATTRIBUTION & LICENSE PRESERVATION:
+   This copyright notice and permission notice MUST remain intact in all copies
+   or substantial portions of the Software and its prompt/documentation files.
+   You may not remove attribution or misrepresent the origin of the Software.
+
+3. NO WARRANTY:
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+   FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OF THE SOFTWARE.
+
+4. ENFORCEMENT:
+   Unauthorized resale, paid repackaging, or commercial redistribution of this
+   Software constitutes copyright infringement and is subject to DMCA takedown
+   notices and legal remedies.
+
+For commercial licensing or partnership inquiries, contact the repository owner
+via GitHub: https://github.com/mrizki158/cartoon-explainer-engine

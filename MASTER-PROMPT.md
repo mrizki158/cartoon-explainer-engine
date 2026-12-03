@@ -185,3 +185,7 @@ Pastikan 4 file berikut lengkap:
 - [ ] BGM kontekstual prosedural bebas hak cipta
 - [ ] Audio akhir `-14.0 LUFS (±0.5 LU)` & True Peak `≤ -1.0 dBTP`
 - [ ] Paket 4 file lengkap di `siap-upload/<ep>/`
+
+---
+
+> **Lisensi & Hak Cipta:** © 2026 `mrizki158` ([github.com/mrizki158/cartoon-explainer-engine](https://github.com/mrizki158/cartoon-explainer-engine)) — **Creator License (Dilarang Jual Ulang)**. Gratis digunakan untuk membuat video konten pribadi/channel sendiri; **dilarang keras diperjualbelikan ulang** sebagai produk digital, paket template, atau materi kursus berbayar tanpa izin tertulis pemilik.
