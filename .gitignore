@@ -1,0 +1,19 @@
+node_modules/
+out/
+siap-upload/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Abaikan file media render & audio mentah besar agar repo tetap ringan
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+public/assets/episodes/*
+!public/assets/episodes/README.md
