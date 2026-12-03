@@ -2,7 +2,7 @@
 
 Engine produksi video explainer kartun **2.5D vertikal 9:16** (`1080×1920`, `30 fps`) untuk **YouTube Shorts, Instagram Reels, dan TikTok** — ditenagai **Remotion (React + TypeScript)** dan **Python Audio/Visual Pipeline**.
 
-Dirancang khusus agar bisa langsung dikendalikan oleh AI Coding Agent (**Antigravity, Claude Code, Cursor, OpenCode**) hanya dengan copy-paste 1 file: **[`MASTER-PROMPT.md`](./MASTER-PROMPT.md)**.
+Dirancang khusus agar bisa langsung dikendalikan oleh AI Coding Agent (**Antigravity, Claude Code, Cursor, OpenCode**) hanya dengan copy-paste 1 file: **[`MASTER-PROMPT.md`](./MASTER-PROMPT.md)** — atau ikuti panduan lengkap langkah demi langkah untuk manusia di **[`PANDUAN-INSTALASI-WORKFLOW.md`](./PANDUAN-INSTALASI-WORKFLOW.md)**.
 
 ---
 
@@ -58,6 +58,7 @@ npm run dev
 ```text
 cartoon-explainer-engine/
 ├── MASTER-PROMPT.md                 # Master prompt lengkap siap paste ke AI coding agent
+├── PANDUAN-INSTALASI-WORKFLOW.md    # Panduan instalasi & workflow harian lengkap (untuk manusia)
 ├── guides/
 │   ├── visual-style-generator.md    # Style-lock Gemini untuk background & cutaway 2.5D
 │   ├── character-cheatsheet-template.md # Template lock desain karakter maskot 100% on-model
